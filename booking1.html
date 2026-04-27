@@ -1,0 +1,88 @@
+<html>
+<head>
+<title>Smart laboratory equipment booking portal</title>
+
+<script>
+function validation()
+{
+let name = document.getElementById("uname").value;
+let phone = document.getElementById("phn").value;
+let address = document.getElementById("ad").value;
+let district = document.getElementById("dis").value;
+let state = document.getElementById("st").value;
+let eq = document.getElementById("eqp").value;
+
+
+if(name == "") {
+ alert("Name must be filled out");
+ return false;
+}
+
+if(phone!=10) {
+ alert(" correct Phone number must be filled out");
+ return false;
+}
+
+if(address == "") {
+ alert("Address must be filled out");
+ return false;
+}
+
+if(district == "") {
+ alert("District must be filled out");
+ return false;
+}
+
+if(state == "") {
+ alert("State must be filled out");
+ return false;
+}
+
+if(eq == "") {
+ alert("Equipment must be specified");
+ return false;
+}
+
+if(count == null) {
+ alert("Please select count");
+ return false;
+}
+
+return true;
+}
+</script>
+
+</head>
+
+<body>
+
+<h3>Smart laboratory equipment booking portal</h3>
+
+<form onsubmit="return validation()">
+
+Name: <input id="uname" type="text"><br><br>
+
+Phone Number: <input id="phn" type="text"><br><br>
+
+Address: <input id="ad" type="text"><br><br>
+
+District: <input id="dis" type="text"><br><br>
+
+State: <input id="st" type="text"><br><br>
+
+Equipment Needed: <input id="eqp" type="text"><br><br>
+
+<label>Count</label><br>
+<input type="radio" name="count" value="1">1
+<input type="radio" name="count" value="2">2
+<input type="radio" name="count" value="3">3
+<input type="radio" name="count" value="4">4<br><br>
+
+<button type="submit">Submit</button>
+
+</form>
+
+<h4>Thank You!! Visit Again..</h4>
+
+</body>
+</html>
